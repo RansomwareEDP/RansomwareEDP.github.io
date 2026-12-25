@@ -214,7 +214,7 @@ footer a{color:var(--dim);text-underline-offset:4px;margin-left:20px}
   </section>
   <section><p class="pull">Groups rebrand. <em>Dependencies don't.</em></p></section>
 </main>
-<footer><div class="wrap"><div>The biggest little threat intel project in the world. By Reno. <span id="ffresh"></span></div><div><a href="/contact.html">Contact and citation</a><a href="https://endkrysha.com/">End Krysha</a></div></div></footer>
+<footer><div class="wrap"><div>The biggest little threat intel project in the world. By RENO. <span id="ffresh"></span></div><div><a href="/contact.html">Contact and citation</a><a href="https://endkrysha.com/">End Krysha</a></div></div></footer>
 
 <script>
 const R='https://research.therenoproject.org/';
@@ -222,7 +222,7 @@ const SNAP={"months":{"2025-12":{"total":757,"by_group":{"qilin":175,"safepay":5
 const PAGES=[
  ['Who is involved',[['Group profiles','groups','{g} ransomware groups: history, methods, live claims'],['Most wanted','most-wanted.html','People wanted, indicted or sanctioned'],['Lineage explorer','tools/ransomware-lineage-explorer.html','Who rebranded into whom'],['Group toolkits','tools/ransomware-toolkit-profiles-v2.html','The software each group uses']]],
  ['Money and servers',[['Exchange profiles','exchanges','{x} profiles of exchanges serving Russia/CIS networks'],['Exchange lineage explorer','tools/exchange-lineage-explorer.html','Which exchange replaced which'],['Hosting profiles','bphs','{b} bulletproof hosting providers'],['The enablement layer','enablement-layer.html','The commercial chain above those hosts']]],
- ['What pressure does',[['Takedown scoreboard','scoreboard.html','Operations scored on real effect'],['Reconstitution interval','reconstitution.html','How fast groups recover after a hit'],['Sanctions and indictments','tracker.html','Designations, indictments and seizures, with status'],['KPI tracker','kpi/','Nine measures of disruption, by quarter']]],
+ ['What pressure does',[['Takedown scoreboard','scoreboard.html','Operations scored on real effect'],['Reconstitution interval','reconstitution.html','How fast groups recover after a hit'],['Sanctions and indictments','tracker.html','Designations, indictments and seizures, with status'],['KPI tracker','kpi/','Is the pressure working? Six measures']]],
  ['Data and tools',[['Ecosystem map','map','The whole system on one screen'],['Data console','observatory','Search 30,000 victim claims since 2020'],['KRYSHA simulator','krysha.html','Try a disruption plan yourself'],['Views by role','ransomware-role-lenses-v0.1.html','For investigators, analysts, finance and leaders']]],
  ['Read',[['Research Hub','','The full index, with how recent each item is'],['Library','library/','Framework documents and references'],['Monthly reports','library/#monthly','One summary for each month'],['Ecosystem modules','ransomware-edp-modules-v1.0.html','A deep dive on each part of the ecosystem']]],
  ['New to ransomware',[['Plain-language primer','ransomware-for-dummies-v1.0.html','Start here'],['Ransomware: an expos\u00e9','ransomware-expose-v1.0.html','A guided introduction for new analysts'],['End Krysha','https://endkrysha.com/','The stories and the people behind the data']]]];
@@ -274,6 +274,7 @@ function renderChanges(){
 }
 /* SITE UPDATES. Add new entries at the TOP. The page shows the first sentence of the newest five. */
 const SITE_UPDATES = [
+  { date: "2026-12-25", text: "The KPI tracker is rebuilt around one question: is the pressure working? Six measures, each with its direction and what to do about it.", tags: [] },
   { date: "2026-12-24", text: "The front page and Research Hub have a new layout, and their numbers now update themselves.", tags: [] },
   { date: "2026-12-04", text: "EDP Monthly for November 2026 is published: the US order cutting the MEXC exchange off from American finance over its dealings with Russia's sanctioned crypto network, Ukrainian and FBI action against the core of the crew behind Chaos ransomware (four in custody; 28 companies paid more than $40.5 million), an alleged INC and Lynx affiliate extradited from Italy to the United States, a second Operation Endgame action against the StealC stealer with 6.4 million stolen logins recovered, and leak-site claims at a record 1,278 that falls to 983 without one inflated brand. In the Library under Monthly Reports; the map's delta view now shows November.", tags: ["library","map"] },
   { date: "2026-11-01", text: "EDP Monthly for October 2026 is published: the UK designation of the Kyrgyz payment rails beside Grinex and A7 (TokenSpot and the Cryptomus and Heleket operator), the FBI and Dutch police seizure of the Virtualine bulletproof host with data on more than 3,000 customers, a Russian Qilin core member in German custody, the $6.3 billion Binance theft and the issuer freezes that followed, and leak-site claims up 22 percent to 1,056 on the N0n debut. In the Library under Monthly Reports; the map's delta view now shows October.", tags: ["library","map"] },

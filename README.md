@@ -6,4 +6,4 @@ Homepage for the Ransomware Ecosystem Network Observatory, a structural analysis
 
 This repository holds the landing page. The full research site (ecosystem map, group profiles, infrastructure profiles, the KRYSHA simulator, the live intelligence feed, and the document library) lives in the companion repository and is served at https://research.therenoproject.org/.
 
-Open research, maintained by Reno.
+Open research, maintained by RENO.
